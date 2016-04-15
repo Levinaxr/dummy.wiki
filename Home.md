@@ -1,1 +1,3 @@
 Welcome to the dummy wiki!
+
+### Now how do I delete this page, that's the question...
